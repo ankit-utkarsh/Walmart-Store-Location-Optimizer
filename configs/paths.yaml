@@ -1,0 +1,13 @@
+# Data paths
+data:
+  raw: "data/raw/"
+  processed: "data/processed/"
+  
+# Model paths
+models:
+  output_dir: "models/"
+  metrics: "models/metrics.json"
+  
+# Visualization outputs
+visualizations:
+  shap_plots: "models/shap_plots/" 

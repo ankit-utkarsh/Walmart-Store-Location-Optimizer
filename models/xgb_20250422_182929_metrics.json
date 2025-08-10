@@ -1,0 +1,56 @@
+{
+  "accuracy": 0.8526946107784431,
+  "precision": 0.792713567839196,
+  "recall": 0.755688622754491,
+  "f1": 0.773758430410791,
+  "threshold": 0.6,
+  "auc": 0.932857398974506,
+  "confusion_matrix": [
+    [
+      1505,
+      165
+    ],
+    [
+      204,
+      631
+    ]
+  ],
+  "train_metrics": {
+    "accuracy": 0.9204828893544846,
+    "precision": 0.9012618296529968,
+    "recall": 0.8551331936545944,
+    "f1": 0.8775917677776072,
+    "threshold": 0.6,
+    "auc": 0.9798342740162158,
+    "confusion_matrix": [
+      [
+        6369,
+        313
+      ],
+      [
+        484,
+        2857
+      ]
+    ]
+  },
+  "feature_importance": {
+    "population_x": 0.3070315420627594,
+    "population_y": 0.1993337869644165,
+    "total_wages": 0.14063255488872528,
+    "population_per_competitor": 0.07511021196842194,
+    "target_gravity_score": 0.03381115943193436,
+    "density": 0.03280001878738403,
+    "rent_price": 0.031040355563163757,
+    "longitude": 0.030907874926924706,
+    "total_competitor_gravity_score": 0.027798248454928398,
+    "income_per_capita": 0.027714380994439125,
+    "income_per_rent": 0.027088506147265434,
+    "latitude": 0.025743728503584862,
+    "target_count_within_10km": 0.02105901949107647,
+    "total_competitors_within_10km": 0.019928647205233574,
+    "costco_count_within_10km": 0.0,
+    "costco_gravity_score": 0.0,
+    "population_per_store_density": 0.0,
+    "is_test": 0.0
+  }
+}

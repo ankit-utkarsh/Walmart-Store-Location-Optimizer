@@ -1,0 +1,111 @@
+{
+  "models": [
+    {
+      "accuracy": 0.8170139711105849,
+      "precision": 0.39854339469957517,
+      "recall": 0.9434865900383141,
+      "f1": 0.5603754800170673,
+      "roc_auc": 0.9403708861563771,
+      "pr_auc": 0.6776849481297857,
+      "confusion_matrix": [
+        [
+          23662,
+          5946
+        ],
+        [
+          236,
+          3940
+        ]
+      ],
+      "plot_paths": {
+        "confusion_matrix": "evaluation\\plots\\mlp_20250420_203650_confusion_matrix.png",
+        "roc_curve": "evaluation\\plots\\mlp_20250420_203650_roc_curve.png",
+        "pr_curve": "evaluation\\plots\\mlp_20250420_203650_pr_curve.png"
+      },
+      "shap_plot_paths": {
+        "shap_summary": "evaluation\\shap\\mlp_20250420_203650_shap_summary.png",
+        "shap_bar": "evaluation\\shap\\mlp_20250420_203650_shap_bar.png"
+      },
+      "model_path": "models\\mlp_20250420_203650.joblib",
+      "model_type": "mlp",
+      "model_name": "mlp_20250420_203650"
+    },
+    {
+      "error": "The feature names should match those that were passed during fit.\nFeature names unseen at fit time:\n- city\n"
+    },
+    {
+      "accuracy": 0.851172152498224,
+      "precision": 0.44776851397743994,
+      "recall": 0.8745210727969349,
+      "f1": 0.5922802465131366,
+      "roc_auc": 0.9349441417665931,
+      "pr_auc": 0.6652756306910192,
+      "confusion_matrix": [
+        [
+          25104,
+          4504
+        ],
+        [
+          524,
+          3652
+        ]
+      ],
+      "plot_paths": {
+        "confusion_matrix": "evaluation\\plots\\xgb_20250420_203356_confusion_matrix.png",
+        "roc_curve": "evaluation\\plots\\xgb_20250420_203356_roc_curve.png",
+        "pr_curve": "evaluation\\plots\\xgb_20250420_203356_pr_curve.png"
+      },
+      "shap_plot_paths": {
+        "shap_summary": "evaluation\\shap\\xgb_20250420_203356_shap_summary.png",
+        "shap_bar": "evaluation\\shap\\xgb_20250420_203356_shap_bar.png",
+        "shap_dependence_0": "evaluation\\shap\\xgb_20250420_203356_shap_dependence_0_population_x.png",
+        "shap_dependence_1": "evaluation\\shap\\xgb_20250420_203356_shap_dependence_1_population_y.png",
+        "shap_dependence_2": "evaluation\\shap\\xgb_20250420_203356_shap_dependence_2_income_per_rent.png",
+        "shap_dependence_3": "evaluation\\shap\\xgb_20250420_203356_shap_dependence_3_population_per_competitor.png",
+        "shap_force_0": "evaluation\\shap\\xgb_20250420_203356_shap_force_0.png",
+        "shap_force_1": "evaluation\\shap\\xgb_20250420_203356_shap_force_1.png",
+        "shap_force_2": "evaluation\\shap\\xgb_20250420_203356_shap_force_2.png"
+      },
+      "model_path": "models\\xgb_20250420_203356.joblib",
+      "model_type": "xgb",
+      "model_name": "xgb_20250420_203356"
+    },
+    {
+      "accuracy": 0.851172152498224,
+      "precision": 0.44776851397743994,
+      "recall": 0.8745210727969349,
+      "f1": 0.5922802465131366,
+      "roc_auc": 0.9349441417665931,
+      "pr_auc": 0.6652756306910192,
+      "confusion_matrix": [
+        [
+          25104,
+          4504
+        ],
+        [
+          524,
+          3652
+        ]
+      ],
+      "plot_paths": {
+        "confusion_matrix": "evaluation\\plots\\xgb_20250420_203436_confusion_matrix.png",
+        "roc_curve": "evaluation\\plots\\xgb_20250420_203436_roc_curve.png",
+        "pr_curve": "evaluation\\plots\\xgb_20250420_203436_pr_curve.png"
+      },
+      "shap_plot_paths": {
+        "shap_summary": "evaluation\\shap\\xgb_20250420_203436_shap_summary.png",
+        "shap_bar": "evaluation\\shap\\xgb_20250420_203436_shap_bar.png",
+        "shap_dependence_0": "evaluation\\shap\\xgb_20250420_203436_shap_dependence_0_population_x.png",
+        "shap_dependence_1": "evaluation\\shap\\xgb_20250420_203436_shap_dependence_1_population_y.png",
+        "shap_dependence_2": "evaluation\\shap\\xgb_20250420_203436_shap_dependence_2_income_per_rent.png",
+        "shap_dependence_3": "evaluation\\shap\\xgb_20250420_203436_shap_dependence_3_population_per_competitor.png",
+        "shap_force_0": "evaluation\\shap\\xgb_20250420_203436_shap_force_0.png",
+        "shap_force_1": "evaluation\\shap\\xgb_20250420_203436_shap_force_1.png",
+        "shap_force_2": "evaluation\\shap\\xgb_20250420_203436_shap_force_2.png"
+      },
+      "model_path": "models\\xgb_20250420_203436.joblib",
+      "model_type": "xgb",
+      "model_name": "xgb_20250420_203436"
+    }
+  ]
+}

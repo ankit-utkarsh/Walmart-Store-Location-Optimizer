@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.8713926298653248,
+  "precision": 0.4876453488372093,
+  "recall": 0.8035928143712575,
+  "f1": 0.6069651741293532,
+  "auc": 0.9362356341016043,
+  "confusion_matrix": [
+    [
+      5217,
+      705
+    ],
+    [
+      164,
+      671
+    ]
+  ],
+  "feature_importance": {
+    "population_y": 0.31360185146331787,
+    "population_x": 0.2941959500312805,
+    "population_per_competitor": 0.06013030186295509,
+    "target_gravity_score": 0.042169805616140366,
+    "rent_price": 0.041629184037446976,
+    "total_wages": 0.037163712084293365,
+    "density": 0.03493897616863251,
+    "longitude": 0.03167783096432686,
+    "income_per_capita": 0.029270626604557037,
+    "latitude": 0.028191043063998222,
+    "income_per_rent": 0.024951636791229248,
+    "total_competitor_gravity_score": 0.022685125470161438,
+    "target_count_within_10km": 0.02115445025265217,
+    "total_competitors_within_10km": 0.018239473924040794,
+    "costco_count_within_10km": 0.0,
+    "costco_gravity_score": 0.0,
+    "population_per_store_density": 0.0
+  }
+}
